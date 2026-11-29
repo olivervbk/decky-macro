@@ -14,7 +14,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/olivervbk/decky-macro-daemon-plugin.git"
+    "url": "git+https://github.com/olivervbk/decky-macro.git"
   },
   "keywords": [
     "decky",
